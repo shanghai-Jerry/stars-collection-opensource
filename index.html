@@ -331,10 +331,10 @@ footer{border-top:1px solid var(--line);padding:44px 0 52px;text-align:center}
     </div>
   </section>
 
-  <!-- 功能：星路上的二十七个营地 -->
+  <!-- 功能：星路上的二十九个营地 -->
   <section id="features" class="features wrap">
     <div class="sec-head reveal">
-      <h2>星路上的二十七个营地</h2>
+      <h2>星路上的二十九个营地</h2>
       <p>从每日评分到成长档案，每一处都为「坚持」而设计。页面左侧的星路会随你下行逐一点亮——就像 App 里的打卡星图。</p>
     </div>
 
@@ -630,6 +630,39 @@ footer{border-top:1px solid var(--line);padding:44px 0 52px;text-align:center}
     <article class="feature">
       <div class="feature-inner">
         <div class="feature-body">
+          <h3>星数冲刺<small>互动区第六玩法 · 掷骰算数冲向 101</small></h3>
+          <p class="feature-lead">经典数学桌游 Prime Climb 的数字版：两颗骰子（0 算 10，对子能用 4 次），每颗骰用加减乘除之一推动自己的棋子，两枚都恰好落在 101 才赢——乘除快跳、加减收官（91~100 是金色收官区）。点一颗骰、选一枚棋子、再点运算键，算式链一步步亮出来，走错还能撤一步。</p>
+          <ul>
+            <li>🎲 掷骰算数：一颗骰走一步，加减乘除自己挑，走一步看一步</li>
+            <li>🎯 恰好到 101：两枚都正好落在 101 才赢，收官区还会提示「还差 N」</li>
+            <li>💥 撞子：停在对方棋子上，对方那枚回起点（小星童档只退 10 格）</li>
+            <li>🤖 三档难度：小星童只加减、大星童四则、星空大师 AI 全力；也能亲子同屏轮流爬</li>
+            <li>🔁 全程回放：每一手的算式都记着，赢了输了都看得懂</li>
+          </ul>
+        </div>
+        <div class="feature-media"><div class="phone"><img src="images/intro_prime_climb.jpg" alt="星数冲刺对局棋盘与算式链" loading="lazy"></div></div>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="feature-inner">
+        <div class="feature-body">
+          <h3>质数魔移<small>踩到红色质数格，二选一</small></h3>
+          <p class="feature-lead">棋盘上的颜色不是装饰：橙=2、绿=3、蓝=5、紫=7，11、13、101 这些更大的质数整格是红色，合数格子底下的小圆点就是它拆出来的质因数（12 底下是 2×2×3）。棋子停在红色质数格就能二选一——跳到下一个红格，或把另一枚棋子翻倍，红色格子从此藏着奖励。</p>
+          <ul>
+            <li>✨ 触发条件：回合结束新落在红色质数格，101 上岸格除外</li>
+            <li>🚀 跳到下一个红格：97 踩到魔移可以直达 101 冲线</li>
+            <li>×2 另一枚翻倍：「乘 2」的直觉，玩着玩着就长出来了</li>
+            <li>🎨 乘法拼色、除法拿色：14×3 找「橙+紫+绿」三个点的格子就是 42，42÷7 去掉紫点剩 6</li>
+          </ul>
+        </div>
+        <div class="feature-media"><div class="phone"><img src="images/intro_prime_magic.jpg" alt="质数魔移二选一弹窗" loading="lazy"></div></div>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="feature-inner">
+        <div class="feature-body">
           <h3>桌面服务卡片<small>不打开 App 也能打卡</small></h3>
           <p class="feature-lead">把「今天还有什么没做」直接摆到桌面，顺手点一下，当天的任务就闭环了。</p>
           <ul>
@@ -780,7 +813,31 @@ footer{border-top:1px solid var(--line);padding:44px 0 52px;text-align:center}
 
       <div class="ver reveal">
         <div>
-          <span class="ver-badge">v1.6.11<em>最新</em></span>
+          <span class="ver-badge">v1.6.12<em>最新</em></span>
+          <h3>掷骰算数，把两枚棋子送上 101</h3>
+          <a class="ver-link" href="https://github.com/shanghai-Jerry/stars-collection-opensource/blob/main/xhs_v1612_update.md" target="_blank" rel="noopener">完整更新说明</a>
+        </div>
+        <ul>
+          <li>星数冲刺：互动区第六玩法——掷骰算数，两枚棋子恰好落在 101 才赢，乘除快跳、加减收官</li>
+          <li>质数魔移：踩到红色质数格二选一，跳到下一个红格或另一枚翻倍；橙=2 绿=3 蓝=5 紫=7，合数格下的小圆点就是质因数</li>
+          <li>三档难度 + 亲子同屏：小星童只加减、大星童四则、星空大师全力，打完还有全程回放</li>
+          <li>成长日记换日记体页眉：大日号 + 农历节气 + 衬线宋体 + 朱红印章，农历历表 1900~2100 逐日核验</li>
+          <li>日记照片像朋友圈：单张按原比例完整显示，多张每行三张，清晰度一起修好</li>
+          <li>目标新增「每月几号」：月循环任务只在选中的日子出现与提醒，29~31 号遇小月自动跳过</li>
+          <li>拍照识别一次导入多张：相册多选最多 9 张或连拍，逐张处理，认不出的图可跳过</li>
+          <li>词库组内页录入收进弹层，列表空间还回来；导入确认页改词光标不再乱跳</li>
+        </ul>
+        <figure class="ver-banner">
+          <picture>
+            <source type="image/webp" srcset="images/intro_v1612_update.webp">
+            <img src="images/intro_v1612_update.jpg" alt="星愿池 v1.6.12 版本更新一览横图" loading="lazy">
+          </picture>
+        </figure>
+      </div>
+
+      <div class="ver reveal">
+        <div>
+          <span class="ver-badge">v1.6.11</span>
           <h3>全家来跳格子，数星星破密码</h3>
           <a class="ver-link" href="https://github.com/shanghai-Jerry/stars-collection-opensource/blob/main/xhs_v1611_update.md" target="_blank" rel="noopener">完整更新说明</a>
         </div>
